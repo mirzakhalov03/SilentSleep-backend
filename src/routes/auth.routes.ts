@@ -29,10 +29,10 @@ const router = Router();
  *             properties:
  *               email:
  *                 type: string
- *                 example: admin@example.com
+ *                 example: admin@apnolog.uz
  *               password:
  *                 type: string
- *                 example: supersecret
+ *                 example: qwerty1234
  *     responses:
  *       200:
  *         description: Login successful — returns accessToken, sets refreshToken cookie
